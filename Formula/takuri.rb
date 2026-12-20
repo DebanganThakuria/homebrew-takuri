@@ -2,8 +2,8 @@
 class Takuri < Formula
   desc "Free, local-first novel writing studio that saves stories as Markdown"
   homepage "https://github.com/DebanganThakuria/takuri"
-  url "https://github.com/DebanganThakuria/takuri/releases/download/v1.0.0/Takuri.html"
-  sha256 "b34ba823781185e532f9f5c6552e8da2bac5b56ec03bb6e3936016c993854064"
+  url "https://github.com/DebanganThakuria/takuri/releases/download/v1.0.1/Takuri.html"
+  sha256 "ff0cfc7c75017c30cc876ab309df1790a562c1bbc786e92ddfb1d837fc254980"
   license "MIT"
 
   def install
