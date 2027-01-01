@@ -2,15 +2,15 @@
 class Takuri < Formula
   desc "Free, local-first novel writing studio that saves stories as Markdown"
   homepage "https://github.com/DebanganThakuria/takuri"
-  url "https://github.com/DebanganThakuria/takuri/releases/download/v1.1.1/Takuri.html"
-  sha256 "bd741667bb007b667105afc4b9a51eff710c93c5c54e755fcaa0b6a3b42fdda3"
+  url "https://github.com/DebanganThakuria/takuri/releases/download/v1.1.3/Takuri.html"
+  sha256 "424f4092e7833c9a28c58b1deb8089ffdfc9f38c968aa9b0138a659119c2f2b4"
   license "MIT"
 
   depends_on "node"
 
   resource "takuri-mcp" do
-    url "https://github.com/DebanganThakuria/takuri/releases/download/v1.1.1/takuri-mcp.mjs"
-    sha256 "9ce942985c802856ff60a6584d45099dd574b37e8f2e17f0489203206d13c843"
+    url "https://github.com/DebanganThakuria/takuri/releases/download/v1.1.3/takuri-mcp.mjs"
+    sha256 "ab1ca160d3cf152ee2cdeb4b032671fc932e4413da6c820c63f8de9bba8260a7"
   end
 
   def install
